@@ -1,0 +1,19 @@
+{
+  "name": "Gruvbox Dark",
+  "icon": "󰏘",
+  "mode": "curated",
+  "dynamic_from_wallpaper": false,
+  "palette": {
+    "bg0": "#1d2021",
+    "bg1": "#282828",
+    "bg2": "#3c3836",
+    "fg0": "#ebdbb2",
+    "fg1": "#bdae93",
+    "accent": "#fabd2f",
+    "accent2": "#fe8019",
+    "green": "#b8bb26",
+    "yellow": "#fabd2f",
+    "red": "#fb4934",
+    "border": "#504945"
+  }
+}

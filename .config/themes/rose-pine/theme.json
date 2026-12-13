@@ -1,0 +1,19 @@
+{
+  "name": "Rose Pine",
+  "icon": "󰤄",
+  "mode": "curated",
+  "dynamic_from_wallpaper": false,
+  "palette": {
+    "bg0": "#191724",
+    "bg1": "#1f1d2e",
+    "bg2": "#26233a",
+    "fg0": "#e0def4",
+    "fg1": "#908caa",
+    "accent": "#ebbcba",
+    "accent2": "#c4a7e7",
+    "green": "#9ccfd8",
+    "yellow": "#f6c177",
+    "red": "#eb6f92",
+    "border": "#403d52"
+  }
+}

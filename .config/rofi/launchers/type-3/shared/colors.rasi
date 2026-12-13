@@ -1,0 +1,6 @@
+/**
+ * Dynamic Theme Sync for Rofi Launcher
+ * Automatically updated by ~/.config/themes/scripts/theme-apply.py
+ */
+
+@import "~/.config/rofi/colors/active.rasi"

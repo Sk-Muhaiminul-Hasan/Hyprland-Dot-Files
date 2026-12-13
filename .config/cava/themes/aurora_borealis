@@ -1,0 +1,22 @@
+[color]
+gradient = 1
+gradient_color_1 = '#0b3c5d'
+gradient_color_2 = '#1d6a96'
+gradient_color_3 = '#00a896'
+gradient_color_4 = '#02c39a'
+gradient_color_5 = '#52b788'
+gradient_color_6 = '#74c69d'
+gradient_color_7 = '#95d5b2'
+gradient_color_8 = '#b7e4c7'
+
+horizontal_gradient = 1
+horizontal_gradient_color_1 = '#0b3c5d'
+horizontal_gradient_color_2 = '#00a896'
+horizontal_gradient_color_3 = '#52b788'
+horizontal_gradient_color_4 = '#b7e4c7'
+horizontal_gradient_color_5 = '#b7e4c7'
+horizontal_gradient_color_6 = '#52b788'
+horizontal_gradient_color_7 = '#00a896'
+horizontal_gradient_color_8 = '#0b3c5d'
+
+blend_direction = 'up'

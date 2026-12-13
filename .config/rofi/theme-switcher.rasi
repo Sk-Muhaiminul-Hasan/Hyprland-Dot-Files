@@ -1,0 +1,152 @@
+/**
+ * Apple Liquid Glass Theme Switcher Menu for Rofi (SUPER + T)
+ * Step 1: Themes List with Wallpaper/Palette Thumbnail Previews
+ * Dynamically synced with ~/.config/rofi/colors/active.rasi
+ */
+
+@import "~/.config/rofi/colors/active.rasi"
+
+configuration {
+    show-icons:                  true;
+    hover-select:                true;
+    me-select-entry:             "";
+    me-accept-entry:             "MousePrimary";
+}
+
+* {
+    font:                        "MesloLGS Nerd Font 11";
+    background-color:            transparent;
+    text-color:                  @foreground;
+}
+
+window {
+    transparency:                "real";
+    location:                    center;
+    anchor:                      center;
+    width:                       540px;
+    enabled:                     true;
+    padding:                     0px;
+    border:                      1px solid;
+    border-radius:               20px;
+    border-color:                @border-col;
+    background-color:            @background;
+    cursor:                      "default";
+}
+
+mainbox {
+    enabled:                     true;
+    spacing:                     10px;
+    padding:                     16px;
+    background-color:            transparent;
+    children:                    [ "inputbar", "message", "listview" ];
+}
+
+inputbar {
+    enabled:                     true;
+    spacing:                     10px;
+    padding:                     11px 15px;
+    border:                      1px solid;
+    border-radius:               14px;
+    border-color:                @border-col;
+    background-color:            @background-alt;
+    text-color:                  @foreground;
+    children:                    [ "prompt", "entry" ];
+}
+
+prompt {
+    enabled:                     true;
+    background-color:            transparent;
+    text-color:                  @selected;
+    font:                        "MesloLGS Nerd Font Bold 11";
+}
+
+entry {
+    enabled:                     true;
+    background-color:            transparent;
+    text-color:                  @foreground;
+    cursor:                      text;
+    placeholder:                 "Search themes or actions...";
+    placeholder-color:           @foreground-muted;
+}
+
+message {
+    enabled:                     true;
+    margin:                      0px;
+    padding:                     6px 12px;
+    border-radius:               10px;
+    background-color:            @background-alt;
+    text-color:                  @foreground-muted;
+}
+
+textbox {
+    background-color:            transparent;
+    text-color:                  @foreground-muted;
+    font:                        "MesloLGS Nerd Font 9";
+    vertical-align:              0.5;
+    horizontal-align:            0.5;
+}
+
+listview {
+    enabled:                     true;
+    columns:                     1;
+    lines:                       8;
+    cycle:                       true;
+    dynamic:                     true;
+    scrollbar:                   true;
+    layout:                      vertical;
+    fixed-height:                false;
+    spacing:                     6px;
+    background-color:            transparent;
+    text-color:                  @foreground;
+}
+
+scrollbar {
+    handle-width:                4px;
+    handle-color:                @accent-border;
+    border-radius:               4px;
+    background-color:            transparent;
+    margin:                      2px 0px 2px 6px;
+}
+
+element {
+    enabled:                     true;
+    orientation:                 horizontal;
+    spacing:                     12px;
+    padding:                     7px 12px;
+    border:                      1px solid;
+    border-radius:               12px;
+    border-color:                transparent;
+    background-color:            transparent;
+    text-color:                  @foreground;
+    cursor:                      pointer;
+    children:                    [ "element-icon", "element-text" ];
+}
+
+element normal.normal,
+element alternate.normal {
+    background-color:            transparent;
+    text-color:                  @foreground;
+}
+
+element selected.normal {
+    background-color:            @selected;
+    border-color:                @selected;
+    text-color:                  @selected-fg;
+}
+
+element-icon {
+    size:                        38px;
+    background-color:            transparent;
+    cursor:                      inherit;
+    vertical-align:              0.5;
+    horizontal-align:            0.5;
+}
+
+element-text {
+    background-color:            transparent;
+    text-color:                  inherit;
+    highlight:                   bold;
+    cursor:                      inherit;
+    vertical-align:              0.5;
+    horizontal-align:            0.0;
+}

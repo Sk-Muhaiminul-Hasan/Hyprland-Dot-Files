@@ -1,0 +1,19 @@
+{
+  "name": "Everforest",
+  "icon": "󰌪",
+  "mode": "curated",
+  "dynamic_from_wallpaper": false,
+  "palette": {
+    "bg0": "#1e2326",
+    "bg1": "#272e33",
+    "bg2": "#374145",
+    "fg0": "#d3c6aa",
+    "fg1": "#9da9a0",
+    "accent": "#a7c080",
+    "accent2": "#83c092",
+    "green": "#a7c080",
+    "yellow": "#dbbc7f",
+    "red": "#e67e80",
+    "border": "#495156"
+  }
+}

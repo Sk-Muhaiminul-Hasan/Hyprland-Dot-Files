@@ -1,0 +1,6 @@
+{
+  "name": "Auto Wallpaper",
+  "icon": "󰌁",
+  "mode": "dynamic",
+  "dynamic_from_wallpaper": true
+}

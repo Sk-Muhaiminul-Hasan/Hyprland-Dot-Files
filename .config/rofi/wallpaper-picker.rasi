@@ -1,0 +1,156 @@
+/**
+ * Apple Liquid Glass Wallpaper Preview Grid for Rofi (Step 2 of SUPER + T)
+ * Displays cached rounded wallpaper thumbnails in a 4x2 scrollable grid.
+ * Dynamically synced with ~/.config/rofi/colors/active.rasi
+ */
+
+@import "~/.config/rofi/colors/active.rasi"
+
+configuration {
+    show-icons:                  true;
+    hover-select:                true;
+    me-select-entry:             "";
+    me-accept-entry:             "MousePrimary";
+}
+
+* {
+    font:                        "MesloLGS Nerd Font 10";
+    background-color:            transparent;
+    text-color:                  @foreground;
+}
+
+window {
+    transparency:                "real";
+    location:                    center;
+    anchor:                      center;
+    width:                       940px;
+    enabled:                     true;
+    padding:                     0px;
+    border:                      1px solid;
+    border-radius:               22px;
+    border-color:                @border-col;
+    background-color:            @background;
+    cursor:                      "default";
+}
+
+mainbox {
+    enabled:                     true;
+    spacing:                     12px;
+    padding:                     18px;
+    background-color:            transparent;
+    children:                    [ "inputbar", "message", "listview" ];
+}
+
+inputbar {
+    enabled:                     true;
+    spacing:                     10px;
+    padding:                     11px 16px;
+    border:                      1px solid;
+    border-radius:               14px;
+    border-color:                @border-col;
+    background-color:            @background-alt;
+    text-color:                  @foreground;
+    children:                    [ "prompt", "entry" ];
+}
+
+prompt {
+    enabled:                     true;
+    background-color:            transparent;
+    text-color:                  @selected;
+    font:                        "MesloLGS Nerd Font Bold 11";
+}
+
+entry {
+    enabled:                     true;
+    background-color:            transparent;
+    text-color:                  @foreground;
+    cursor:                      text;
+    placeholder:                 "Filter wallpapers...";
+    placeholder-color:           @foreground-muted;
+}
+
+message {
+    enabled:                     true;
+    margin:                      0px;
+    padding:                     7px 14px;
+    border-radius:               10px;
+    background-color:            @background-alt;
+    text-color:                  @foreground-muted;
+}
+
+textbox {
+    background-color:            transparent;
+    text-color:                  @foreground-muted;
+    font:                        "MesloLGS Nerd Font 9";
+    vertical-align:              0.5;
+    horizontal-align:            0.5;
+}
+
+listview {
+    enabled:                     true;
+    columns:                     4;
+    lines:                       2;
+    cycle:                       true;
+    dynamic:                     true;
+    scrollbar:                   true;
+    layout:                      vertical;
+    flow:                        horizontal;
+    fixed-height:                false;
+    fixed-columns:               true;
+    spacing:                     12px;
+    background-color:            transparent;
+    text-color:                  @foreground;
+}
+
+scrollbar {
+    handle-width:                5px;
+    handle-color:                @accent-border;
+    border-radius:               4px;
+    background-color:            transparent;
+    margin:                      4px 0px 4px 8px;
+}
+
+element {
+    enabled:                     true;
+    orientation:                 vertical;
+    spacing:                     8px;
+    padding:                     10px 10px 9px 10px;
+    border:                      1px solid;
+    border-radius:               16px;
+    border-color:                transparent;
+    background-color:            @background-alt;
+    text-color:                  @foreground;
+    cursor:                      pointer;
+    children:                    [ "element-icon", "element-text" ];
+}
+
+element normal.normal,
+element alternate.normal {
+    background-color:            @background-alt;
+    border-color:                transparent;
+    text-color:                  @foreground;
+}
+
+element selected.normal {
+    background-color:            @selected;
+    border-color:                @selected;
+    text-color:                  @selected-fg;
+}
+
+element-icon {
+    size:                        176px;
+    background-color:            transparent;
+    cursor:                      inherit;
+    vertical-align:              0.5;
+    horizontal-align:            0.5;
+}
+
+element-text {
+    background-color:            transparent;
+    text-color:                  inherit;
+    highlight:                   bold;
+    cursor:                      inherit;
+    font:                        "MesloLGS Nerd Font 9.5";
+    vertical-align:              0.5;
+    horizontal-align:            0.5;
+}

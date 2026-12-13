@@ -1,0 +1,19 @@
+{
+  "name": "Nord",
+  "icon": "󰜗",
+  "mode": "curated",
+  "dynamic_from_wallpaper": false,
+  "palette": {
+    "bg0": "#242933",
+    "bg1": "#2e3440",
+    "bg2": "#3b4252",
+    "fg0": "#eceff4",
+    "fg1": "#d8dee9",
+    "accent": "#88c0d0",
+    "accent2": "#81a1c1",
+    "green": "#a3be8c",
+    "yellow": "#ebcb8b",
+    "red": "#bf616a",
+    "border": "#4c566a"
+  }
+}

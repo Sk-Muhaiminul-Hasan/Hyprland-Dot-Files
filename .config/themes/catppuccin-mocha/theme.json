@@ -1,0 +1,19 @@
+{
+  "name": "Catppuccin Mocha",
+  "icon": "󰄛",
+  "mode": "curated",
+  "dynamic_from_wallpaper": false,
+  "palette": {
+    "bg0": "#11111b",
+    "bg1": "#1e1e2e",
+    "bg2": "#313244",
+    "fg0": "#cdd6f4",
+    "fg1": "#a6adc8",
+    "accent": "#cba6f7",
+    "accent2": "#89b4fa",
+    "green": "#a6e3a1",
+    "yellow": "#f9e2af",
+    "red": "#f38ba8",
+    "border": "#45475a"
+  }
+}

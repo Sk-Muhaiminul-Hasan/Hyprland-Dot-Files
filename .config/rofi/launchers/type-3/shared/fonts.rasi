@@ -1,0 +1,7 @@
+/**
+ * Fonts for Rofi Launcher
+ */
+
+* {
+    font: "MesloLGS Nerd Font 11";
+}

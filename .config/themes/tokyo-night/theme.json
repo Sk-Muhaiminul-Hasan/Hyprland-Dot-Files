@@ -1,0 +1,19 @@
+{
+  "name": "Tokyo Night",
+  "icon": "󰖔",
+  "mode": "curated",
+  "dynamic_from_wallpaper": false,
+  "palette": {
+    "bg0": "#16161e",
+    "bg1": "#1a1b26",
+    "bg2": "#24283b",
+    "fg0": "#c0caf5",
+    "fg1": "#9aa5ce",
+    "accent": "#7aa2f7",
+    "accent2": "#bb9af7",
+    "green": "#9ece6a",
+    "yellow": "#e0af68",
+    "red": "#f7768e",
+    "border": "#414868"
+  }
+}

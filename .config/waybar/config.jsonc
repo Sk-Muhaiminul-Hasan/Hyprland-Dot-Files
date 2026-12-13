@@ -1,0 +1,121 @@
+{
+    "layer": "top",
+    "position": "top",
+    "margin-top": 7,
+    "margin-left": 12,
+    "margin-right": 12,
+    "spacing": 8,
+    "reload_style_on_change": true,
+
+    "modules-left": [
+        "hyprland/workspaces",
+        "tray"
+    ],
+
+    "modules-center": [
+        "clock"
+    ],
+
+    "modules-right": [
+        "custom/theme",
+        "group/hardware",
+        "pulseaudio",
+        "network",
+        "custom/notification"
+    ],
+
+    "hyprland/workspaces": {
+        "format": "{name}",
+        "on-click": "activate",
+        "on-scroll-up": "hyprctl dispatch workspace e-1",
+        "on-scroll-down": "hyprctl dispatch workspace e+1",
+        "all-outputs": true,
+        "sort-by-number": true
+    },
+
+    "tray": {
+        "icon-size": 16,
+        "spacing": 8
+    },
+
+    "clock": {
+        "interval": 15,
+        "format": "{:%I:%M %p}",
+        "tooltip": false,
+        "on-click": "sh -c '[ -f /tmp/waybar_media_card.pid ] && kill -USR1 $(cat /tmp/waybar_media_card.pid) || true'"
+    },
+
+    "custom/theme": {
+        "format": "󰏘",
+        "tooltip": true,
+        "tooltip-format": "Left-click: Switch Theme\nRight-click: Cycle Theme Wallpaper",
+        "on-click": "~/.config/themes/scripts/theme-menu.sh",
+        "on-click-right": "python3 ~/.config/themes/scripts/theme-apply.py --cycle-wallpaper"
+    },
+
+    "group/hardware": {
+        "orientation": "inherit",
+        "modules": [
+            "cpu",
+            "memory"
+        ]
+    },
+
+    "cpu": {
+        "interval": 5,
+        "format": "󰍛 {usage}%",
+        "tooltip-format": "CPU Load: {usage}%"
+    },
+
+    "memory": {
+        "interval": 5,
+        "format": "󰘚 {percentage}%",
+        "tooltip-format": "RAM: {used:0.1f}G / {total:0.1f}G ({percentage}%)"
+    },
+
+    "pulseaudio": {
+        "format": "{icon} {volume}%",
+        "format-bluetooth": "󰂯 {volume}%",
+        "format-muted": "󰝟 Muted",
+        "format-icons": {
+            "headphone": "󰋋",
+            "default": ["󰕿", "󰖀", "󰕾"]
+        },
+        "scroll-step": 5,
+        "on-click": "pavucontrol",
+        "on-click-right": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"
+    },
+
+    "network": {
+        "format-wifi": "󰤨 {essid}",
+        "format-ethernet": "󰈀 Wired",
+        "format-disconnected": "󰤭 Offline",
+        "max-length": 18,
+        "tooltip-format-wifi": "{essid} ({signalStrength}%)\nIP: {ipaddr}\nClick: Wi-Fi Menu · Right-click: Editor",
+        "tooltip-format-ethernet": "Ethernet · {ifname}\nIP: {ipaddr}",
+        "tooltip-format-disconnected": "Disconnected\nClick to connect",
+        "on-click": "networkmanager_dmenu",
+        "on-click-right": "nm-connection-editor"
+    },
+
+    "custom/notification": {
+        "tooltip": true,
+        "format": "{icon}",
+        "format-icons": {
+            "notification": "󱅫",
+            "none": "󰂜",
+            "dnd-notification": "󰂠",
+            "dnd-none": "󰪓",
+            "inhibited-notification": "󰂛",
+            "inhibited-none": "󰪑",
+            "dnd-inhibited-notification": "󰂛",
+            "dnd-inhibited-none": "󰪑"
+        },
+        "return-type": "json",
+        "exec-if": "which swaync-client",
+        "exec": "swaync-client -swb",
+        "on-click": "swaync-client -t -sw",
+        "on-click-right": "swaync-client -d -sw",
+        "escape": true
+    }
+}

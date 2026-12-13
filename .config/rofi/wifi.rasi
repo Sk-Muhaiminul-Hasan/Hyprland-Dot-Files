@@ -1,0 +1,152 @@
+/**
+ * Apple Liquid Glass Top-Right Wi-Fi Popover for networkmanager_dmenu
+ * Dynamically synced with ~/.config/rofi/colors/active.rasi
+ */
+
+@import "~/.config/rofi/colors/active.rasi"
+
+* {
+    font:                        "MesloLGS Nerd Font 11";
+    background-color:            transparent;
+    text-color:                  @foreground;
+}
+
+window {
+    transparency:                "real";
+    location:                    northeast;
+    anchor:                      northeast;
+    x-offset:                    -12px;
+    y-offset:                    52px;
+    width:                       410px;
+    enabled:                     true;
+    padding:                     0px;
+    border:                      1px solid;
+    border-radius:               20px;
+    border-color:                @border-col;
+    background-color:            @background;
+    cursor:                      "default";
+}
+
+mainbox {
+    enabled:                     true;
+    spacing:                     10px;
+    padding:                     14px;
+    background-color:            transparent;
+    children:                    [ "inputbar", "message", "listview" ];
+}
+
+inputbar {
+    enabled:                     true;
+    spacing:                     10px;
+    padding:                     11px 15px;
+    border:                      1px solid;
+    border-radius:               14px;
+    border-color:                @border-col;
+    background-color:            @background-alt;
+    text-color:                  @foreground;
+    children:                    [ "prompt", "entry" ];
+}
+
+prompt {
+    enabled:                     true;
+    background-color:            transparent;
+    text-color:                  @selected;
+    font:                        "MesloLGS Nerd Font Bold 11";
+}
+
+entry {
+    enabled:                     true;
+    background-color:            transparent;
+    text-color:                  @foreground;
+    cursor:                      text;
+    placeholder:                 "Search networks...";
+    placeholder-color:           @foreground-muted;
+}
+
+message {
+    enabled:                     true;
+    margin:                      0px;
+    padding:                     8px 12px;
+    border-radius:               12px;
+    background-color:            @background-alt;
+    text-color:                  @foreground;
+}
+
+textbox {
+    background-color:            transparent;
+    text-color:                  @foreground-muted;
+    vertical-align:              0.5;
+    horizontal-align:            0.0;
+}
+
+listview {
+    enabled:                     true;
+    columns:                     1;
+    lines:                       9;
+    cycle:                       true;
+    dynamic:                     true;
+    scrollbar:                   false;
+    layout:                      vertical;
+    fixed-height:                false;
+    spacing:                     4px;
+    background-color:            transparent;
+    text-color:                  @foreground;
+}
+
+element {
+    enabled:                     true;
+    spacing:                     10px;
+    padding:                     10px 13px;
+    border:                      1px solid;
+    border-radius:               12px;
+    border-color:                transparent;
+    background-color:            transparent;
+    text-color:                  @foreground;
+    cursor:                      pointer;
+}
+
+element normal.normal,
+element alternate.normal {
+    background-color:            transparent;
+    text-color:                  @foreground;
+}
+
+element normal.active,
+element alternate.active {
+    background-color:            @background-alt;
+    border-color:                @active;
+    text-color:                  @active;
+}
+
+element normal.urgent,
+element alternate.urgent {
+    background-color:            transparent;
+    text-color:                  @urgent;
+}
+
+element selected.normal {
+    background-color:            @selected-bg;
+    border-color:                @accent-border;
+    text-color:                  @foreground;
+}
+
+element selected.active {
+    background-color:            @selected;
+    border-color:                @selected;
+    text-color:                  @selected-fg;
+}
+
+element selected.urgent {
+    background-color:            @urgent;
+    border-color:                @urgent;
+    text-color:                  @selected-fg;
+}
+
+element-text {
+    background-color:            transparent;
+    text-color:                  inherit;
+    highlight:                   bold;
+    cursor:                      inherit;
+    vertical-align:              0.5;
+    horizontal-align:            0.0;
+}
